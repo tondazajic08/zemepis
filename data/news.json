@@ -1,6 +1,83 @@
 {
-"updated": "2026-12-19T01:21:53Z",
+"updated": "2026-12-19T07:58:45Z",
 "items": [
+{
+"t": "Z USA odešlo více lidí, než se do nich přistěhovalo. Poprvé za 72 let",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWm1xcVhLaEpZX242ajJDLXVqUkdXdzk0THpzb0RpV3hpM0N5NkxDUmtrbFhULU9xVGNUUk41VUZaZmM3Z3FPQ2ZFLTlQX2lNRkZuUV9sMGlZQlNieUpWX3BURkVrRmR2Y3RsOVZha3QyTTFqb1F0aUZKTWRhZVJDMnhmWHBmZ29BbW11a3hQQ25fQ3FEcEdZLXk4N0xYZDVzTTZYbnluUFgwR2pPaDFtX19tTmhwSloyUllzYUJJMHhVTEpoVWNTMU1veVpyZGdlQ3c?oc=5",
+"s": "Refresher.cz",
+"d": "2026-12-19T06:56:00Z",
+"k": "USA"
+},
+{
+"t": "Trumpova administrativa schválila dodávku zbraní Izraeli v hodnotě miliard dolarů",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZE9uMEZZOG8wa0Y5WjZDRi1hT0NvaXNJLVBNUUlWaXdPY0xsRkl6UTdjQ0JpM0R6YUdpQkVXUDQwa0pQM3JSaU9lTFQ2NHRiaXdaWXNmS1RYcWZBLVZTM2d5bkZjN1RLX0Q2SGtULVNybjhnQXoyRjRKU3A4R3Y2Nm9GUXREV242bU5vQTdyWTh0TVNOLVFzaW5jLXZCZUZBSnBUR2F2UjN0WUR0bDNpVndDZlRzaFVxd3ZuRWVua0c1SXpkdkJvOXNB?oc=5",
+"s": "ČT24",
+"d": "2026-12-19T06:38:24Z",
+"k": "USA"
+},
+{
+"t": "Strategický posun ve vztazích mezi Kanadou a Singapurem.",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEpLSW1lNWJoc0dOOUxZcEEyaFktTmdNNmF4QzdaZ284WTFmZGllOGExX1ZFUno2NV9fZjJJaVQ1YXhnWGNoZEZ6ZmprNjlnOHIyRFB0X0E5MzRNZGlxT3kwYTlxODB1MzBxcFZRSXhiWkZJeWtIWWxnbVBLaVdkQTJsWXNKTmNYMUt2b1loZGtDRnJlVXMxSndyc1JjZw?oc=5",
+"s": "Vietnam.vn",
+"d": "2026-12-19T05:28:33Z",
+"k": "Kanada"
+},
+{
+"t": "Soudní stopka Trumpovu plánu. USA nesmí používat Guantánamo pro zadržování migrantů",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2NVc0JkTnRvMURBTk5lcUstTlRoQXdIQVNIZm5zSkNndjFlbGR3ME0zcXZ3dXJSOFRBcVNEanZ1bVZxVk5Eck1iWnhGZXZpN1Jna3dScjBBMG5xZ3N2WnoyTXNRVzlzaHo3X2NaUGdNWHVRU01OQXh2cF9uMElsOXZ3dFd5QXJCY0JRdXdtb1VESUc3Y3ozcTU5Sy03WHAxcG93bXBqOHNmemJFLTNlVnA3TUF2X001bHdyZ0ZBMHdEQQ?oc=5",
+"s": "iROZHLAS",
+"d": "2026-12-19T05:22:00Z",
+"k": "USA"
+},
+{
+"t": "Trump se zaradoval, že Harry s Meghan odjeli z USA. Se zbytkem rodiny to ale má jinak",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTnhuQWVvRElHYWlQLVFHVkJoeGJHYVByYXMyRU9SOUNhcmFRU2N4VWZ0cUVwOERxVXZ3enBBRVdxVUZMRkpqVktncExCaF92RFNHNlE4OHBPN1NTd3B0dFBjUmo4ZkZYWnd5VEJpQWVSN1M4eExJeGdFYUVTNTQwZjBqczBwWndDZDVYa084cnhfSVliaFFBWTMzTUNGSFNrN29TQ0tqcUhZV0JFYUdsNVFDSHBIV0NmY2NRZ29QbHA4LTRLUFZoX2wyNkFhOWVUZ3NSOVNDWi1PQnl1cTVQdk1XRjViemk0V19fc18tdUhwdjlaTnc?oc=5",
+"s": "Aktuálně.cz",
+"d": "2026-12-19T05:06:08Z",
+"k": "USA"
+},
+{
+"t": "Ve Středočeském kraji se staví obří adrenalinová atrakce, jako mají v USA. Rozpočet má stovky milionů korun",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNTlraWJ3WWlIWXJWLTZjQUVENmd2ZklBbzR2OFdjZDZJUFdpSExNZmdvV3BkRWxvUG9leEdXTDhJTkxOVFQ4QlJoVU1sbFpiNlN3SVNDOExTb3NMZmlSal92d3FVM29YeWlQVWlIODFyQlVyOE0xZ3FNMHpLTUtmU3dPR1A4VW9MTGl1TkR0UGtqY0ZQZXROSTZ2T2ZYQ2lOdUpNZG91WWlSMmstV2JLYWtDNjJCLWZUQ2Q5dzYwOHZFT21pTEY3d1puOEtvVHNXVFhYY2RBdTFzYVlKdFQwOVVrUHdvamlmNXpRdm1B?oc=5",
+"s": "NESPECHEJ.cz",
+"d": "2026-12-19T05:00:00Z",
+"k": "USA"
+},
+{
+"t": "USA přidaly na svůj černý seznam vývozců dalších 47 organizací a jednotlivců.",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEVqZUNLMDltc2RQdGJibmpvN0RNc25WMzBFeEtGWkotN0RUMXh5RFVOakR1cGtJUVRHZHY5ZFZIenhKb1lOYU1XbHhkaS1saU90TTY3VDVmd2piSld2QTBVanNZcUphX3ozLVEzVzY3VFE0cWE3cnpISDRNbDRtZlFGbGsxeTFhQU9uRA?oc=5",
+"s": "Vietnam.vn",
+"d": "2026-12-19T04:56:55Z",
+"k": "USA"
+},
+{
+"t": "EU sankce rozptýlily obavy z návratu Ruska. V USA hrozí bojkot",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTmVwZGVISnFOU3RQLWpKWGhrclpvVHdHOXVHWXEwU0RzOU9rM3RWeEZSVlNQWXFMWl80cFA0djZza2FRNGdIcnBxZ1lpU3NUTEh1V1dwZ3ZsTnJwWWdnQTQ3WW5OTFJYTk11OWduNFdHZ19STDZ2aFAwWWZDUEhQVF9TeEtyNmVRbzVid0dnWmhNVHFHN1YxNkpoLThySzF1Mjh1a2dCTzcxS0JRQlhpa1IzOVNsX3RaUlVqd0JHSzdLMnZnTC04N3hVU3Zhd1lRQ2JwTXBaVWZobWM?oc=5",
+"s": "iSport.cz",
+"d": "2026-12-19T04:00:00Z",
+"k": "USA"
+},
+{
+"t": "Bilance ČESKO - KANADA z MS U20 v hokeji: všechny vzájemné duely",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalY1MXJqYWhDU1o0Q0IwN1FfcTdqR3pBUnNIdm1KbGEzVXZ1SUN4ODF3Y1pPaWR5UzVXWVBSTVQ4Rkc3cEdrcDFheEtXOE5fU3pTX1VPM0NKTkdWb2FndnlaQjNoVUtCTHM5QzhDeFdzcXpFTzVrdDNpLXZkbXJ4Ukx2UzYtTGlxVFlVdGxQd1hHLVRMempYUjRoYS1KcjdKR3kzYkI4Z0hSWFJYSnI3UmprNU9yS1hh?oc=5",
+"s": "HokejZpravy.cz",
+"d": "2026-12-19T01:58:11Z",
+"k": "Kanada"
+},
+{
+"t": "JT Wyman Bio, ceny a & info o draftu",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02TDBGZVM0LXFSR3BscU1IeEhuOTZQU1VYTG9ZYmFVRDZzQWFERnZieGlGVV9yQlViMHpiT1lHS1FmbWRGZUxPM3hmd2dVdFFySWZNT0ZaamZBMnFhTzk4?oc=5",
+"s": "NHL.com",
+"d": "2026-12-19T01:15:32Z",
+"k": "USA"
+},
+{
+"t": "Nepřiměřený policejní zásah proti seniorce v USA budí emoce. Použili taser i pepřový sprej",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzlSYmpkOHBWemhIUTVsSnVfNkZ6YWU5YWtRbURMY0g5UERLcDNGMDZtQWRkQnFjUnlaYmZGQkcxdjQ4SUZJREtCaTVlc3dsTUVwN2ZCZXplT29GU2RkY2E2SnVzelJ3dEFYajZVQWpqX254WS1DcHJtV3AxWmhYRUVySlNUY2FzbzZ4dlYtNVVCblFpdnB1SmU2ODdkMUdPRmVPLTZNZDhkaEtjQjFfLVgtc0cxZFEteTdCZlo2QnJEcHlFekhFMHd1MA?oc=5",
+"s": "Seznam",
+"d": "2026-12-19T00:25:32Z",
+"k": "USA"
+},
 {
 "t": "O Pochettinově nástupci na lavičce USA bude brzy jasno: Martínez už vedl Portugalsko i Belgii",
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN3J0MTlQanRYSUhiMzdNbEw2VzJQN0R1M2s5Y25uMmxxUXRKN25OMVdkcjJUNS0zX1FaOVZZX21rNWRyYjVGZ1hqTVZtRldNU1BlX3FOY3p1ajczaVFiT2VPOEVFMW13SUhRWEdRalVUcnBGYlE2bGF4eURBYzJKS2xMMWNmXzlUcl9UencwYjc0eUVXUjJKRlFsQ3RKMFVQUHkyekdxZWxpd052dG1UMjV0NzZhZkluRnlFWUNWaU9QTDc3UlE5cnZXWjRCVkE?oc=5",
@@ -51,20 +128,6 @@
 "k": "USA"
 },
 {
-"t": "Kanada zamítla žádost Francie o vydání akademika libanonského původu Hassana Diaba",
-"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vNndTbVlpUVo1X0dzUnVGWS0xU0lTTE5tOEdWMmtmaWtnWWFGN19SMDY3Q3pFcHFVeHpCcWZISDFtSWJ4WDJFdw?oc=5",
-"s": "Deník N",
-"d": "2026-12-18T19:59:08Z",
-"k": "Kanada"
-},
-{
-"t": "Bilance ČESKO - KANADA z MS U20 v hokeji: všechny vzájemné duely",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalY1MXJqYWhDU1o0Q0IwN1FfcTdqR3pBUnNIdm1KbGEzVXZ1SUN4ODF3Y1pPaWR5UzVXWVBSTVQ4Rkc3cEdrcDFheEtXOE5fU3pTX1VPM0NKTkdWb2FndnlaQjNoVUtCTHM5QzhDeFdzcXpFTzVrdDNpLXZkbXJ4Ukx2UzYtTGlxVFlVdGxQd1hHLVRMempYUjRoYS1KcjdKR3kzYkI4Z0hSWFJYSnI3UmprNU9yS1hh?oc=5",
-"s": "HokejZpravy.cz",
-"d": "2026-12-18T19:58:11Z",
-"k": "Kanada"
-},
-{
 "t": "Šokující záběry: Policista taserem a sprejem zakročil proti seniorce, žena skončila v bezvědomí",
 "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaEpiUjZCMTJjdkt0aW1tUTNsLTB3YkJWZG1JcTNXMFd3dF84LTMwZXRSMDVtTVRYaTd3dTZUcjdCd3haY215UTlEcUdKU0s4RUhNUUZrRUd4RXBvYjlZM1NpUWRCdzV0MEI4RlpWeFFPcldPbkEtaDRTTHJQNzR6T3lUbWxrU3FFdjFUYWFmSjNWNlBFT3VXVmp4eGpZNEg3Y3daTXlqZkN6Y1o0Uk15UTZKSQ?oc=5",
 "s": "CNN Prima NEWS",
@@ -76,13 +139,6 @@
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaDN5bE52MGpCN1I0X25iaF9WRjhjRnpKZVNHYl82RktneEtTczlLcWhya2YzNzY1M1NfYXF6VmpuYnNTNHEzd2NfMXRCd0tJc1ZYaEQwLWdLaExKcmFoVzJsdmlxYmYzVGFSLWM3OG1fV1l4MV8wanY0VkNVbjNLSGxGUHBCdzhjNzlfbmdWZ2VzYVMwQTg3Wnp1TWtkc1hqb1N2UE5ua1dpX2dIM1dWTmgwMHdaN1RXWmpZRFZXdWd0elJWdG5iN0w3ZXRVVXM?oc=5",
 "s": "Seznam",
 "d": "2026-12-18T18:30:44Z",
-"k": "USA"
-},
-{
-"t": "GALERIE: Dlouhé čekání na pomoc: Ukrajina přišla váháním USA o území, energetiku i lidské životy | FOTO 6",
-"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONWxhUjVHVXJoSmVtdlRvQlF4ZV9VeV9mZDFKQmFWT3Rjc3V1cGloSTk2WWNmYkYzcFd5NFkwLWJvbWd1ZEZjM2E1M1huNmRveWFpQTBsWmxQNXFHRl9SNEMtdTNjU0xmX3RDbkZ3TTRFMktuN0tLNTRaMmNncGpaODFjN1h0Tkx4VzBNT2ZUNDJxaXJoMS1OZmVSa1h6QzFGMER0SEE0RlN6eldNY0V5bGRvSjFlQ0NVcFU5bFdCVTdveHpSUXp1ejJYLXlnYU1VeWRuWFcxb1B0WWJlMW9YVEM4aXFLeVNGampuQzdoUEk?oc=5",
-"s": "Blesk.cz",
-"d": "2026-12-18T17:59:22Z",
 "k": "USA"
 },
 {
@@ -163,13 +219,6 @@
 "k": "USA"
 },
 {
-"t": "Poprvé za 72 let počet lidí opouštějících Spojené státy překročil počet lidí, kteří do nich vstupují.",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWVIM2pydndsenJ1UkZHUC1JelhZTWltV1JkWUV1aGJ6TDV6UmhoaDFtbVBYUkxCZmJiZXlMMUpXd2NDTGVZbDBYRmJlM3padElrSVlEMlJkT21MVkdJLTJjMDhfUGNWRF9fMEtNZkwwNWd5YkZ6Z3NwRGpSRWJUMlMyeE5EaEg1U05tdXhodXNvdmRDTFE?oc=5",
-"s": "Vietnam.vn",
-"d": "2026-12-18T15:53:53Z",
-"k": "USA"
-},
-{
 "t": "Očekávané výsledky světových firem v týdnu od 21. prosince: Paychex, KB Home",
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVhBbU03T2FUT0gxVVQxY3lIOFYxT1hJN0k4ZGxOcWZlUHowOE5MOV83aVdVMV8zWVl0NHphaWxlTnN5ajNNaHVCekxmMzdyWEdEQm5CMGhELUc4YnJ5Z1RDWGt1czVHT0tOMkJMcjNxWm1TS19XVjZvTkdDWk1KcEx5TFdVV0FBNTJFdnJrUnZwcWJvcHktdmZaemRqcklmY1NmLS1HUQ?oc=5",
 "s": "Investiční web",
@@ -189,13 +238,6 @@
 "s": "Vietnam.vn",
 "d": "2026-12-18T13:20:49Z",
 "k": "Kanada"
-},
-{
-"t": "Trump se zaradoval, že Harry s Meghan odjeli z USA. Se zbytkem rodiny to ale má jinak",
-"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNlEyR1FjcHBnNjVPNzFMQW9iT1RZQm55T01jaWhtOFRGcGFsRGMxQWxBdzlWZkI4LVo0SEg3eXB3YVZ3Y0Uwa244aXgwd2FBbmVHYWM5TFlFWjBBWWF0WmZ0Q09ldzZmTmhNTjNjYlc0akJBVmpudHctYlRRWWJmUzZqaGVhdWVBbWF3b1VZYkprUXF1S3VrOW5HMFc1NGtfa3c1QXlaTnpOWXk0bjQtZWRsWlVFWUUxNk15MTFUd0ZHbWxuOXl3VW1mUkdTbTgxbU1JQlp6SkFtR0VJOGxWMnhkdkt2Y3VQQ2hKZlVNbHRpZzVIc3c?oc=5",
-"s": "Aktuálně.cz",
-"d": "2026-12-18T13:19:25Z",
-"k": "USA"
 },
 {
 "t": "Nova získala práva na mistrovství USA v krasobruslení. Hlavní hvězdou bude Ilia Malinin",
@@ -219,53 +261,11 @@
 "k": "USA"
 },
 {
-"t": "České knižní poklady z krajanských rodin v USA dostala darem brněnská knihovna",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVRyR1BIVTRxc21aaXM4TmN0eXVic1gzNEtMRmw1Wk5fck5fWWh0eXJXS2Vvei1BaG1NZEdYTkdTMWZzczFnU3JvVl9FZEZCbm05bXRtNEpVbG9RcC1yWl9JaW5JZ0YzT19LLWxfem9UWV93T1RoMFd5MXc3RVJoRFFBcWl2ZkFPNW1TM1NrV0hrSmVXb1ZiM2pFTm52a3REckhVVDg5QnRJS0xYM1Fha0tUemhjNXZkMXJiemd5TXd6MTQ?oc=5",
-"s": "Novinky",
-"d": "2026-12-18T10:33:35Z",
-"k": "USA"
-},
-{
-"t": "Steve Moses řeší zranění. Derby s Pardubicemi je nejisté",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZnJnLUVzbzk0UkpFaEFwN3FfTEF2bkE4X29tMFduaDExNGJoMU9zZFFydXFXTWhFTWN3SkZsUUxaUTBkdGNERldqSllMWURrc2NsYk5vMnloWi1KdzUzaW1jVU5XeFFGb2VCRDhCZHFRUEtYRmtHR0Q2QW9HMDhPYTUxUU1wblFhUmJzN3VROGhxRGxyaUhVMFlHUVl3R2gyU0RiV0NuelppYmhLaXJ2XzU4QVA2WFdSaUJHMURjMTVZdzBvQzRIUVFmbFNfWEYwZXhBRXNJX0RsMkVrMVJEc05aM2FyZw?oc=5",
-"s": "iSport.cz",
-"d": "2026-12-18T10:30:00Z",
-"k": "USA"
-},
-{
-"t": "US Kongres schválil návrh zákona, který zakazuje dovoz čínských vozidel do USA po dobu nejméně následujících 15 let",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHpoQ3NiY2xwbHl2d3lVOV9MZkZ2dHBsaFU0dFM5QUItNTBhQkdjZ0M5a2c2SzN3UHlWVy1XQ2tQNFhJOTJiZ1p1SmV0el9OQ2Rnc2FCYk92ZkFlZWJFcHUxQVcxeWoySlI2ZWtyMVR2X0twZHZSdlNQdG4zMXBQWDV5bmVpYVlGanJiN1RLZ29tcW9yb3ZVdVk3Q3NHejYyVVhESDgzNXNNRENsUS1mSEtZc295Ry1zNFhWVmc5akJyRDg?oc=5",
-"s": "Zprávy Kurzy.cz",
-"d": "2026-12-18T09:47:45Z",
-"k": "USA"
-},
-{
-"t": "USA tvrdí, že Čína nepřesně citovala Trumpa poté, co jeho výroky vyvolaly na Tchaj-wanu pobouření",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVThPdG81cDRkS2RIX01CUWdwSGY0QS01QzkyU1JiR2c5NW9UTWxnNDBJejd1R0gxNGR1MnIzcFhCVFJDN3R0WkZKUXRmWTFzNTlFM3Y3NF9HamUxcVNKc1V4c0liaEUxZWxiZTIwSXd4S2JLWGtFd2hHdjhfUTVOcFYxcHBGa0w3ZW9OWTQ1d3RNcHd2M2FrbUtXS3JJQXBLSkdwT1RDcno2OElfTWN1S2xfd2pPQUhPWndvY2NxTHozOURneWpVWg?oc=5",
-"s": "Britské listy",
-"d": "2026-12-18T09:35:02Z",
-"k": "USA"
-},
-{
-"t": "Nova Sport 2 a Oneplay přinesou mistrovství USA v krasobruslení",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGNEcUtMd1NiMzZtTXNodEJGaDF0SzNUQUkydGE4ZGFPWlk1TGdWOXp3YS01VEZ2OU9KR0FERUc0MUdGZzVMelhoeXNjZnBUNGN4Q1VteXpkLUV0Nnl1MTVhRVVFNDQyN1R5X2wxVVFFMTVwYlJUTUNLNXNsNXNBRVVsM0F2T3lxRjdHc21fYnpLQQ?oc=5",
-"s": "MediaGuru",
-"d": "2026-12-18T09:10:00Z",
-"k": "USA"
-},
-{
 "t": "V Kanadě se hrál první zápas před MSJ. Skončil kanárem",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlRnYnB2U0k3TnMxTHFacjU0RHdHRkc0ZjRxNHBoWEhnQUlSY1BmWGtwVVVrRzgybi1VMHdxLUJJc1FsMzBmZXhEVlA2aXlmd3ZqYmdRWVdkTnhzZmdldXBFbFFBQk0xY1pPenoxR1RSMnlVODQxUkM4TzdaemZRRFpHenlsSmxwcU9Ic1dHVmlfM0NPdHB3dE9vUGg?oc=5",
 "s": "Hokej.cz",
 "d": "2026-12-18T09:00:00Z",
 "k": "Kanada"
-},
-{
-"t": "Grand Theft Auto VI je největší herní premiérou v historii USA",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeG4wWjFUUG1TQmZhdEt3aVdndUc4dEdzX0tXb2pnMkV0RmFQdWhxUW1ubTB5M1FTQmNmeV9ZbVp6TU1Ma1A5WGRoQWtpNkRYemdFTExpc0VXX0c2SlBVN1h5b3pvTXZLTGFCbGdsTU1RR1Z1ai1xWWx1V3ZkRUFIcDZpWGpvVTBmNjI4Q3hxQ2F6QU5ZSUVUSU1kSXV6QQ?oc=5",
-"s": "Indian TV",
-"d": "2026-12-18T08:36:07Z",
-"k": "USA"
 },
 {
 "t": "Kanadská rozvědka varuje před rostoucími hrozbami. Jmenuje tři země",
@@ -286,6 +286,13 @@
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXJ2V2xiMXQwZ1NRSzRMXzQxRFlkTGNVTjNBVS1tZzRpWk1ITFlCX1BBd2N3ckdDV01HNWpvaGROTy1iYVphWEVjOU9ua1owZHEzTElJcDdYSW1ORTY3RlFYMlB4QjhTSWlpNHhPVm9nbTBNaEpqRVFROFRXeV9UcUVJTHpRdG9JQ3dYSU1Jb1psSndjNVFOZ0QyMGxsalZGVlRuaWhHaVh5ZldoNHE3Vg?oc=5",
 "s": "Vietnam.vn",
 "d": "2026-12-18T07:27:31Z",
+"k": "Kanada"
+},
+{
+"t": "MS v hokejbalu žen: Kanada – Česko",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNVA4Nmg5b3dzSUM1dEFhU2FMbDkxY1ZHWFFEd1lfZE8zN2dodEZCQXFmM1cwQ0pRRXQzLWFsVVhqU09fMjRreE1FVDFMTWM4UGxSem51Rl93UGdDYzlTNVBzcWVHSGVEdW42YzRPQ0lOTzFZeUhUb2RTUXFtdzhBeGFUTXpEYm5pVXd5Z25BQ2I5c0hTLXVCQTN6TGZsWkFRWng4dGFWMkx2VVQtYkRkb1U0MTA?oc=5",
+"s": "ČT sport",
+"d": "2026-12-18T06:42:04Z",
 "k": "Kanada"
 },
 {
@@ -331,6 +338,13 @@
 "k": "Kanada"
 },
 {
+"t": "Hokej Online: Švýcarsko - Norsko 0:0, Mistrovství světa do 20 let",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZ2duUXJMWHJKc2h4V0hqeHVpWE9UWmt1T3FiWDFxWU9fb3lQQXBhdXdoUGRKbWJwdm1KNVQ0T0U4LV9yN0U3MDJPaTlCZDBHRmtOSV9aNWZyVUVaTUx1NWpQZkFKR1NSZXc0?oc=5",
+"s": "iDNES.cz",
+"d": "2026-12-18T02:12:15Z",
+"k": "Kanada"
+},
+{
 "t": "Dostupné zásilky do USA a úpravy cen dopravy v Kanadě, aktualizace 2027",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1o2UHdmZms0ZmRjdVE4ZVJnY2JwRHE0ZTM1anNFM0xlUWJ6S0dQWnhQWFhvVGZrMUJsZ2l0Q29HS3ZrZThPYW9JRnNyWXljcFJIM0dfMjZ4UEk4TnVCY294UU9nNlZac1VxTnBvSjlHTXBUVnZfcWtGRndNRXpJVzdVc3A0SUIxX3B0NC1oSEFFdHFN?oc=5",
 "s": "Kritiky.cz",
@@ -342,6 +356,13 @@
 "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1dHRzFQQUlLbmt6UVQ3Q2tzTzd5RTgwSm5NWDJZVU9VNGc4MGVweERDMVdWa0JDcFlxYnB4Zi02VEw4MmtNUzJ6VU11QnluVWtmSG1lUTZJeW1fRng0dmJOdnJlcUtBcjB6N1JveDc2TE9rb3VQQ21Iak1UcnFNMHR5elJsOFV2b2ZxZjllcVdaeUI2TjVOZUFIN0FTVmwwNnpZSFlQdElFbjliazhMYkc0TQ?oc=5",
 "s": "ČT sport",
 "d": "2026-12-17T13:32:57Z",
+"k": "Kanada"
+},
+{
+"t": "Singapur a Kanada podepsaly rámcovou dohodu o hospodářském partnerství.",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOREFqeHJacWMzUl95VUlkMEVQcTRkX2xYd1Y4WFF4WWs3REtnWTVLSmw2WTZGSi03bEF3YTlwSlAyczRqcmVfaFZGT2pzNEoybzJReE1vOVRGcWMxTVo1RFl0ckMyUF9QcnhIWjRSWXh2TmhDRVdQbG5wVldCT1lLdkhEZ2t0Rl9VWmdEdzk3X0pSWGRyWWIw?oc=5",
+"s": "Vietnam.vn",
+"d": "2026-12-17T13:01:01Z",
 "k": "Kanada"
 },
 {
@@ -380,6 +401,13 @@
 "k": "Kanada"
 },
 {
+"t": "Czech_Republic_Ice_Hockey_Worlds345625044054 | MS v hokeji - Švajčiarsko vs. Kanada",
+"u": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOUG1LTDU2RGpMdDZxQkpacUl6d3NRUHdTSE9KalVfbGNtNjJyVkJ4VnVqVjY0cjZZNmRXSG1XWW1IR1Y4S1ZaY0Q3eWhBSmFiWGdFNTNwS01tRDdaZTBPOTY3d3o5NGdfbkJwd2JjWjl1dTl0cWJ1ZU9hT1VIQV9lQ2ZyTFNpa1FjVTdSLXdvRXRtZU1nVGQydGVGVGxDOXhjYWwza1JNSTNrLVRpOUtDSVpKbU9ybUVKZVVTTFowVGdpNVlibVh1SjFTV0V0UVIxNklXckRCdUtLZUc0dU5zNVg1ek9mdE9WaGZCX3dtMnctaDB0S3Jxb2NibUY3N0IwYVdQOUtuV1VVQzVReXNhdlZhTHNtRFBjdFM4NEFDa3hpX3gtZlRSRF9aNVNLU20xaEhYRFA1Z3FXR2JzUzBSb0JlZWpvaUgzNy1KVXFnNU1BN2sy?oc=5",
+"s": "Noviny.sk",
+"d": "2026-12-17T08:28:14Z",
+"k": "Kanada"
+},
+{
 "t": "Kanadský premiér nepřiznal přátelství se šéfem důležité firmy, dostal pokutu",
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG5RaGtmeEZ4RkZkeFJSbkNXVE40OXlWZkMtYnJUQzFBUkxQakR6SjBoaUJPZUQ1VkhMVlFsZ2ExcGw5ck9qdnVIMzJRY3EzcnJocUhsc19GTjJydFkzVDRmdWY2cU1uRmstOXQyVXZPeE9iWFZaQVBtd3dBLUxjb2pQQXRlTml5V0JXWUFVVVF1MldRdjlDZEQxLUVqaktZVUR5OVpMREJ1anFndFlMSjRlYUZ3bWFVUEp3STJya0ItZ1VBaEQ0SmtB?oc=5",
 "s": "Novinky",
@@ -387,38 +415,10 @@
 "k": "Kanada"
 },
 {
-"t": "Kanada, Mexiko a Brazílie posilují vzájemné vztahy",
-"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVYySzUzam5KUmUtWGx6a1NiTVZLSEJtTGYwT05zLVBvc04tZjA5Vm5qMmNqQVNOWHFocmZqZ2xaMWlVeEZz?oc=5",
-"s": "Argument",
-"d": "2026-12-17T08:02:26Z",
-"k": "Kanada"
-},
-{
-"t": "Czech_Republic_Ice_Hockey_Worlds345625044054 | MS v hokeji - Švajčiarsko vs. Kanada",
-"u": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPRVByTG9GLVhFVHAwTXdTSGVfZ3VpTDlua2c5UURKbHlVOHVTNGJrSUg1a1MzMWpNTTJnS0lPNUprRDRaaWdzUEI4NnFLRmZnQjBJV05TYXhPdm9FdTJ4Zl9mSnNsdk4tWFRDdHRGLWNZRGVQbU44UVd4ZjRUaUZRSFZqbUI0czVRNER2SjNiVER1UVgzbmpoUGZINmpnZWoyc0MtNXI4OUMzajR0aDh6eE00WlJqNmo2ZHNQdmwwRjZaNjI0ZGZaVXc5MXZ3Wk5jaUdkZkp1bWlrY2ozNFdRLXBKOFk4UXVuQXFLZFlWSU9LQkIya2VBTkNCZ01xNTBjdVJqOVZIMmdBVDlnU3JZNTVtbjhIZnFiaThBOUo0c0lFbGk0WXVpVS11djhsOHFUNHNvcmw2c3VpTmhpdUlqY3c0WENYVGJPZ204bk1SM21hZ181?oc=5",
-"s": "Noviny.sk",
-"d": "2026-12-17T06:47:56Z",
-"k": "Kanada"
-},
-{
 "t": "Bývalý kanadský premiér poprvé odhalil svůj vztah se zpěvačkou, která je o 13 let mladší.",
 "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGFpZVJ5QzF4ZURiWVZDcHVuOUxycWhGaDhybERXOGo5RHFOc0k1T1RLbkpNRWl1YXB1Mlo1SEhfYWR5U3ZGNHJodm1CdHp3TjdSTTJkbXJBbVhJbThiTk9LOTZDNmJnQm5LSGM5Sm4wVndQdjJ0blg3TXRYVXBGcldIMHRSZlkzZ04zYlQ1eExYem9UXzVMRVdiZUtTU0xYS3B3?oc=5",
 "s": "Vietnam.vn",
 "d": "2026-12-17T03:02:38Z",
-"k": "Kanada"
-},
-{
-"t": "Kanada čelí hrozbám z Ruska, Íránu a Číny, varoval šéf tajné služby",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTd3eE93M0dvQzh0aWJkZUU5QlhlWHktWFQ1VGZ5RVp3d2t6aWYzbER4d1B1VG9laWNvcTl0Ym1wSFdmaU1sVXVLODRVSlRVeEtJRDVSTjFCZTdjeFZpLVk2UUlWRWlVSDhEMUViSi0zb1RpY2FRNTIzbDRUTDh1a3FyZUY4cFNkbHVvX3JXd08xUW5nUXlETVVnSkt1dmwzVUxqUVRPRlFtS0ZCUVRmaENR?oc=5",
-"s": "ČT24",
-"d": "2026-12-17T01:42:31Z",
-"k": "Kanada"
-},
-{
-"t": "Kanada U20 – statistiky gólů 2026 (MS žen U20): Over 2,5, BTTS a čistá konta | All Football",
-"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBka2w5VzUyUzhBcGJ6SnpJYV9nY1owdHh5ZEVadFFsT0pkNF9EdTRxMUJHVko3NzJXYWcxSlh1M1o0OFl5anNtWTFoVlJYSS1TUE1KWU0tTTFaWWR2MkQ2V0d3NA?oc=5",
-"s": "懂球帝",
-"d": "2026-12-16T20:56:20Z",
 "k": "Kanada"
 }
 ]
